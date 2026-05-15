@@ -1,0 +1,13 @@
+MÉTRICAS OBTENIDAS:
+- R2 Score: -0.1865 (-18.65%)
+- MSE: 108.92
+- Filas procesadas: 1200
+
+DIAGNÓSTICO:
+El modelo base presenta un subajuste severo.
+La variabilidad de los datos de transporte urbano requiere
+un algoritmo de mayor complejidad.
+
+PRÓXIMOS PASOS:
+1. Cambio de algoritmo a DecisionTreeRegressor.
+2. Sintonización de hiperparámetros.

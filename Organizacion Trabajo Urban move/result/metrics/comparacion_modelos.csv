@@ -1,0 +1,4 @@
+modelo,R2,MSE,RMSE,MAE
+linear_regression,-0.025,94.1006,9.7005,8.3231
+random_forest,-0.0356,95.0758,9.7507,8.3352
+decision_tree,-0.1654,106.9934,10.3438,8.9045

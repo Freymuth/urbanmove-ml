@@ -1,0 +1,22 @@
+{
+  "GridSearchCV_DecisionTree": {
+    "mejores_params": {
+      "max_depth": 3,
+      "max_features": null,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2
+    },
+    "mejor_r2_cv": -0.0481
+  },
+  "RandomizedSearchCV_RandomForest": {
+    "mejores_params": {
+      "n_estimators": 300,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": "log2",
+      "max_depth": 5,
+      "bootstrap": true
+    },
+    "mejor_r2_cv": -0.022
+  }
+}

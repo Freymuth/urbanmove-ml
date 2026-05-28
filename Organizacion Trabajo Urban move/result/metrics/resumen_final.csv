@@ -1,0 +1,6 @@
+Modelo,R2 (%),MAE,MSE
+Random Forest Opt.,-1.14,8.32,92.85
+Regresion Lineal,-2.5,8.32,94.1
+Arbol Optimizado,-3.23,8.32,94.77
+Random Forest,-3.72,8.36,95.23
+Arbol Decision,-18.65,8.95,108.92
